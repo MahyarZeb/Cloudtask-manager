@@ -3,7 +3,7 @@
    Author: Mahyar Zeb (23I-2031)
 
    Talks to the Cloudflare Worker REST API.
-   Data is NEVER stored in localStorage — it lives in D1.
+   Data is NEVER stored in localStorage.
    ============================================================ */
 
 // -----------------------------------------------------------------
