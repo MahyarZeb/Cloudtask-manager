@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Wrangler
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Env
+.env
+.env.*
