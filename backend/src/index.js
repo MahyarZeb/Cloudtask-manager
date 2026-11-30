@@ -18,13 +18,12 @@
 // Pages URL in production.
 // ---------------------------------------------------------
 function corsHeaders(origin) {
-  //Mahyar's link
   const isAllowed =
-    origin === "null" ||
-    origin === "https://a7cae5ac.cloudtask-manager.pages.dev" || 
+    origin === "https://cloudtask-manager.pages.dev" ||
     /^http:\/\/(?:localhost|127\.0\.0\.1):\d+$/.test(origin);
+
   return {
-    "Access-Control-Allow-Origin": isAllowed ? origin : "",
+    "Access-Control-Allow-Origin": isAllowed ? origin : "https://cloudtask-manager.pages.dev",
     "Access-Control-Allow-Methods": "GET, POST, PATCH, DELETE, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type",
     "Access-Control-Max-Age": "86400",
