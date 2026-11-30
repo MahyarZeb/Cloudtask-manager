@@ -18,10 +18,10 @@
 // Pages URL in production.
 // ---------------------------------------------------------
 function corsHeaders(origin) {
-  // TODO: Replace this placeholder with the real Pages URL in Phase 5.
+  //Mahyar's link
   const isAllowed =
     origin === "null" ||
-    origin === "https://cloudtask-manager.pages.dev/" || // <-- PASTE IT HERE (No slash at the end)
+    origin === "https://cloudtask-manager.pages.dev" || // 
     /^http:\/\/(?:localhost|127\.0\.0\.1):\d+$/.test(origin);
   return {
     "Access-Control-Allow-Origin": isAllowed ? origin : "",
