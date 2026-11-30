@@ -18,8 +18,9 @@
 // Pages URL in production.
 // ---------------------------------------------------------
 function corsHeaders(origin) {
-  const isAllowed =
-    origin === "https://cloudtask-manager.pages.dev" ||
+    const isAllowed =
+    origin === "null" ||
+    origin === "https://a7cae5ac.cloudtask-manager.pages.dev" || // <-- ENSURE THIS HAS THE a7cae5ac part
     /^http:\/\/(?:localhost|127\.0\.0\.1):\d+$/.test(origin);
 
   return {
